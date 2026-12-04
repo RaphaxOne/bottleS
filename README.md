@@ -6,7 +6,7 @@ Sistema de inspección de tapas mediante visión artificial y control automátic
 
 **Idioma / Language:** [Español](#español) · [English](#english)
 
-![BottleS - System demonstration](BottleS_demo_GitHub.gif)
+![BottleS - System demonstration](BottleS_demo.gif)
 
 ---
 
